@@ -1,0 +1,60 @@
+[theme]
+base = "light"
+primaryColor = "#1D4ED8"
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#F8FAFC"
+textColor = "#0F172A"
+linkColor = "#1D4ED8"
+borderColor = "#CBD5E1"
+codeBackgroundColor = "#F1F5F9"
+codeTextColor = "#334155"
+showWidgetBorder = true
+showSidebarBorder = true
+baseRadius = "8px"
+buttonRadius = "8px"
+paddingTop = "1rem"
+paddingBottom = "2.5rem"
+baseFontSize = 15
+headingFontWeights = [700, 600, 600, 600, 500, 500]
+linkUnderline = false
+chartCategoricalColors = [
+    "#1D4ED8",
+    "#059669",
+    "#D97706",
+    "#7C3AED",
+    "#DC2626",
+    "#0284C7",
+    "#64748B",
+]
+chartSequentialColors = [
+    "#EFF6FF",
+    "#DBEAFE",
+    "#BFDBFE",
+    "#93C5FD",
+    "#60A5FA",
+    "#3B82F6",
+    "#2563EB",
+    "#1D4ED8",
+    "#1E40AF",
+    "#1E3A8A",
+]
+chartDivergingColors = [
+    "#B91C1C",
+    "#DC2626",
+    "#EF4444",
+    "#F87171",
+    "#FCA5A5",
+    "#BFDBFE",
+    "#93C5FD",
+    "#60A5FA",
+    "#2563EB",
+    "#1D4ED8",
+]
+dataframeBorderColor = "#CBD5E1"
+dataframeHeaderBackgroundColor = "#F1F5F9"
+dataframeHeaderTextColor = "#0F172A"
+
+[theme.sidebar]
+backgroundColor = "#F1F5F9"
+secondaryBackgroundColor = "#FFFFFF"
+borderColor = "#CBD5E1"
