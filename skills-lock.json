@@ -6,6 +6,13 @@
       "skillPath": "skills/frontend-design/SKILL.md",
       "source": "anthropics/skills",
       "sourceType": "github"
+    },
+    "herdr-app": {
+      "commit": "218274c3f77d4915a3b9dbe16b3248cc94180758",
+      "computedHash": "f463ab080e4db5e5ce1b420bf6e2085e63c5f622ba734af150a85841b7691626",
+      "skillPath": "skills/herdr-app/SKILL.md",
+      "source": "BIGPPWONG/herdr-app-skills",
+      "sourceType": "github"
     }
   },
   "version": 2
