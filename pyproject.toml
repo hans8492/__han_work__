@@ -17,5 +17,7 @@ dependencies = [
 [dependency-groups]
 dev = [
     "basedpyright>=1.40.2",
+    "ipykernel>=7.4.0",
+    "jupyterlab>=4.6.6",
     "jupyterlab-lsp>=5.3.0",
 ]

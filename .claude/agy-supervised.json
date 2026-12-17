@@ -1,0 +1,9 @@
+{
+  "agentMode": "accept-edits",
+  "permissions": {
+    "allow": [
+      "command(regex:^hc( .*)?$)",
+      "command(regex:^uv run .*)"
+    ]
+  }
+}
