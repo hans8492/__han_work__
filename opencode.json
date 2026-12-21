@@ -1,6 +1,8 @@
 {
   "$schema": "https://opencode.ai/config.json",
+  "model": "opencode/muse-ember-1.1-free",
   "instructions": [
-    ".opencode/rules/*.md"
+    ".opencode/rules/*.md",
+    ".agents/rules/sdd-supervisor-workflow.md"
   ]
 }
